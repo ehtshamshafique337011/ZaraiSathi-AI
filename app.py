@@ -20,9 +20,9 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-BASE_DIR = Path(__file__).resolve().parents[1]
+BASE_DIR = Path(__file__).resolve().parent
 
-MODEL_PATH = BASE_DIR / "models" / "crop_recommendation.joblib"
+MODEL_PATH = BASE_DIR / "crop_recommendation.joblib"
 RESULT_PATH = BASE_DIR / "graphs" / "model_comparison_results.csv"
 
 IMAGE_DIR = BASE_DIR / "assets" / "crops"
